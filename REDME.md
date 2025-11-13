@@ -10,11 +10,9 @@ Login individual
 Saque, depósito e visualização de saldo
 
 Salvamento automático de dados em arquivo (contas.json)
-
 Tudo com persistência de dados, ou seja, as contas e saldos permanecem salvos mesmo após fechar o programa.
 
  Tecnologias usadas
-
  Python 3
 
  JSON (para salvar os dados localmente)
@@ -81,5 +79,6 @@ Pensamento de sistema real
 
 Desenvolvido por Lucas Gabriel Oliveira Silva 💻
 Estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e soluções inteligentes.
+
 
 Disciplina é o que conecta sonho e resultado.
